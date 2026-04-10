@@ -1,0 +1,4 @@
+text
+#EXTM3U
+#EXTINF:-1, Fangjingyi 1550
+https://fangjingyi.cn/1550
